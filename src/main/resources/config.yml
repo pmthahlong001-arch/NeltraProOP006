@@ -1,0 +1,14 @@
+# ╔══════════════════════════════════════════╗
+# ║        NeltraProOp - Configuration       ║
+# ║          Dev For LongKa                  ║
+# ╚══════════════════════════════════════════╝
+
+# Danh sách OP được phép vào server
+# Sau khi thêm/sửa dùng /neltraproop reload
+op-list:
+  VoKyOntop:
+    password: "y@kontop"
+
+# Thêm OP khác:
+#  TênOP:
+#    password: "mậtkhẩu"
